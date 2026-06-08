@@ -72,6 +72,3 @@ jupyter notebook notebooks/analise_exploratoria.ipynb
 
 6. **Triglicérides e glicemia se destacam no alto risco** — Embora com variabilidade intra-grupo, as medianas são visivelmente mais altas no grupo de alto risco, refletindo resistência à insulina.
 
-## Sobre o Autor
-
-Nutricionista e atleta em transição de carreira para análise de dados, com foco em projetos de **health analytics**. Este projeto faz parte do portfólio para demonstrar competências em análise exploratória, visualização de dados e interpretação crítica de resultados em contexto clínico.
